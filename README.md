@@ -84,4 +84,4 @@ Email: [J. Ryan Rembert](mailto:j.ryan.rembert@gmail.com)
 
 [MIT](LICENSE)
 
-Copyright © 2022-2026 J. Ryan Rembert
+Copyright © 2022-2027 J. Ryan Rembert
